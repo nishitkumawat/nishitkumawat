@@ -17,45 +17,7 @@ I’m a developer focused on building **scalable backend systems and full-stack 
 
 ---
 
-## 🛠 Tech Stack  
-
-### 🚀 Backend  
-`Python` · `Django` · `Django REST` · `Node.js` · `Express`
-
-### 🎨 Frontend  
-`React` · `Tailwind CSS` · `HTML` · `CSS`  
-
-### 🗄 Databases  
-`PostgreSQL` · `MySQL` · `MongoDB`  
-
-### ⚙️ Tools & Others  
-`Git` · `REST APIs` · `Cloudinary` · `Linux` · `IoT Systems`
-
----
-
-## 💼 Featured Projects  
-
-### 🔥 EZRun – IoT Control Platform  
-📱 Android app to control IoT devices with secure backend  
-- Flutter frontend + Django backend  
-- Real-time device control & authentication  
-🌐 https://ezrun.in  
-
----
-
-### 🏭 MachMate – Machine Marketplace  
-Platform connecting manufacturers with work seekers  
-- Django backend + React frontend  
-- Designed for real-world industrial use  
-🌐 https://machmate.in  
-
----
-
 ## 📊 GitHub Stats  
-
-![Stats](https://github-readme-stats.vercel.app/api?username=nishitkumawat&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10)  
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nishitkumawat&layout=compact&theme=tokyonight&hide_border=true)  
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=nishitkumawat&theme=tokyonight&hide_border=true)
 
