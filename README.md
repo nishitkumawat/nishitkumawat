@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Nishit Kumawat  
 
 🚀 **Full Stack & Backend Developer**  
-🎓 5th Semester @ LJ Institute of Engineering and Technology  
+🎓 6th Semester @ LJ Institute of Engineering and Technology  
 📍 Ahmedabad, India  
 
 ---
